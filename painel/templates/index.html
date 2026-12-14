@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fazenda do Phipo</title>
+  <link rel="stylesheet" href="/static/painel.css">
+</head>
+<body>
+  <header>
+    <div>
+      <p class="selo">Painel local</p>
+      <h1>{{ canal }}</h1>
+      <p>Aqui você define como cada etapa trabalha, testa e só então publica.</p>
+    </div>
+    <p class="canal" id="canal-status">Consultando o canal...</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Regras do canal</h2>
+      <label>Personagem <input id="personagem" value="{{ regras.personagem }}"></label>
+      <label>Idade <input id="idade" value="{{ regras.idade }}"></label>
+      <label>Cenário <input id="cenario" value="{{ regras.cenario }}"></label>
+      <label>Instruções para os próximos vídeos
+        <textarea id="instrucoes" rows="4">{{ regras.instrucoes }}</textarea>
+      </label>
+      <div class="linha">
+        <label>Tamanho máximo da frase <input id="maxSilabas" type="number" min="8" max="24" value="{{ regras.maxSilabas }}"></label>
+        <p class="nota">No roteiro completo, as falas, a ordem das cenas e o tempo ficam como estão escritos. O vídeo fica entre 2 e 5 minutos.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Roteiros</h2>
+      <p>Cole a temporada ou o roteiro completo. Na temporada, cada linha 01, 02, 03 vira um episódio. No roteiro com cenas, as falas ficam como estão escritas.</p>
+      <label>Todos os roteiros
+        <textarea id="lote" rows="14" placeholder="# PROMPT — A FAZENDA DO PHIPO: HORA DE ALIMENTAR AS GALINHAS&#10;&#10;# ROTEIRO COMPLETO&#10;&#10;## CENA 01 — ABERTURA DA FAZENDA&#10;Tempo: 00:00 a 00:15.&#10;&#10;“Vem pra fazenda, vem aprender,&#10;Tem muita coisa pra gente fazer!”"></textarea>
+      </label>
+      <div class="acoes">
+        <button type="button" id="salvar">Salvar regras</button>
+        <button type="button" class="secundario" id="ler">Ler e organizar</button>
+      </div>
+      <div id="resumo"></div>
+      <div id="fila"></div>
+    </section>
+
+    <section class="card">
+      <h2>Desenho e voz</h2>
+      <div class="linha">
+        <label>Voz
+          <select id="voz">
+            {% for voz in vozes %}
+            <option value="{{ voz }}" {% if voz == regras.voz %}selected{% endif %}>{{ voz }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <label>Velocidade <input id="rate" value="{{ regras.rate }}"></label>
+        <label>Tom <input id="pitch" value="{{ regras.pitch }}"></label>
+      </div>
+      <div class="acoes">
+        <button type="button" id="ver-desenho">Ver desenho</button>
+        <button type="button" class="secundario" id="ouvir">Ouvir frase</button>
+      </div>
+      <img id="quadro" alt="Quadro do Phipo" hidden>
+      <audio id="amostra" controls hidden></audio>
+    </section>
+
+    <section class="card">
+      <h2>Vídeo e YouTube</h2>
+      <div class="linha">
+        <label>Privacidade
+          <select id="privacyStatus">
+            <option value="unlisted" {% if regras.privacyStatus == "unlisted" %}selected{% endif %}>Não listado</option>
+            <option value="private" {% if regras.privacyStatus == "private" %}selected{% endif %}>Privado</option>
+            <option value="public" {% if regras.privacyStatus == "public" %}selected{% endif %}>Público</option>
+          </select>
+        </label>
+        <label class="check"><input id="madeForKids" type="checkbox" {% if regras.madeForKids %}checked{% endif %}> Feito para crianças</label>
+      </div>
+      <div class="acoes">
+        <button type="button" id="tudo">Fazer o de hoje</button>
+        <button type="button" class="secundario" id="gerar">Gerar vídeo</button>
+        <button type="button" class="secundario" id="autorizar">Autorizar canal</button>
+        <button type="button" class="secundario" id="enviar">Enviar ao YouTube</button>
+      </div>
+      <p>Cada execução gera e posta só o próximo episódio. Todo dia às 8h, com o computador ligado, sai mais um.</p>
+      <p id="andamento"></p>
+      <video id="player" controls hidden></video>
+      <p id="link-youtube"></p>
+    </section>
+  </main>
+
+  <script src="/static/painel.js"></script>
+</body>
+</html>

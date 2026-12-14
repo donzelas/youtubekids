@@ -1,0 +1,661 @@
+{
+  "id": "roteiro-001",
+  "title": "A Fazenda do Phipo – Hora de Alimentar as Galinhas | Fazenda do Phipo",
+  "description": "Quando o roteiro vier completo, falar e desenhar exatamente o que está escrito, na mesma ordem, sem resumir e sem trocar as falas. Cada cena dura o tempo marcado. O vídeo fica entre 2 e 5 minutos. Phipo é o hipopótamo da fazenda, com jardineira jeans, camiseta amarela e chapéu de palha.",
+  "language": "pt-BR",
+  "voice": "pt-BR-FranciscaNeural",
+  "rate": "-12%",
+  "pitch": "+8Hz",
+  "repeats": 1,
+  "privacyStatus": "unlisted",
+  "madeForKids": true,
+  "lines": [
+    {
+      "text": "Vem pra fazenda, vem aprender,",
+      "pose": "abertura",
+      "cena": "abertura",
+      "cena_id": 1,
+      "cena_segundos": 15.0
+    },
+    {
+      "text": "Tem muita coisa pra gente fazer!",
+      "pose": "abertura",
+      "cena": "abertura",
+      "cena_id": 1,
+      "cena_segundos": 15.0
+    },
+    {
+      "text": "Com o Phipo vamos brincar,",
+      "pose": "abertura",
+      "cena": "abertura",
+      "cena_id": 1,
+      "cena_segundos": 15.0
+    },
+    {
+      "text": "E dos bichinhos vamos cuidar!",
+      "pose": "abertura",
+      "cena": "abertura",
+      "cena_id": 1,
+      "cena_segundos": 15.0
+    },
+    {
+      "text": "Bom dia, amiguinhos!",
+      "pose": "manha",
+      "cena": "manha",
+      "cena_id": 2,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Que manhã linda! Vocês dormiram bem?",
+      "pose": "manha",
+      "cena": "manha",
+      "cena_id": 2,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "",
+      "legenda": "Que manhã linda! Vocês dormiram bem?",
+      "pausa": 2,
+      "pose": "manha",
+      "cena": "manha",
+      "cena_id": 2,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Hoje temos uma tarefa muito especial aqui na fazenda!",
+      "pose": "manha",
+      "cena": "manha",
+      "cena_id": 2,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Cocó! Cocó!",
+      "pose": "manha",
+      "cena": "manha",
+      "cena_id": 2,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Vocês ouviram isso? Acho que nossas galinhas estão com fome!",
+      "pose": "manha",
+      "cena": "manha",
+      "cena_id": 2,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Antes de visitar nossas amigas, precisamos preparar a comidinha delas!",
+      "pose": "comida",
+      "cena": "comida",
+      "cena_id": 3,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Olhem só! De que cor é o meu balde?",
+      "pose": "comida",
+      "cena": "comida",
+      "cena_id": 3,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "",
+      "legenda": "Olhem só! De que cor é o meu balde?",
+      "pausa": 2,
+      "pose": "comida",
+      "cena": "comida",
+      "cena_id": 3,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Verde! Muito bem!",
+      "pose": "comida",
+      "cena": "comida",
+      "cena_id": 3,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "As galinhas precisam de uma alimentação saudável para crescerem fortes e felizes!",
+      "pose": "comida",
+      "cena": "comida",
+      "cena_id": 3,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Vamos contar comigo?",
+      "pose": "comida",
+      "cena": "comida",
+      "cena_id": 3,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Uma!",
+      "pose": "comida",
+      "cena": "comida",
+      "cena_id": 3,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Duas!",
+      "pose": "comida",
+      "cena": "comida",
+      "cena_id": 3,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Três!",
+      "pose": "comida",
+      "cena": "comida",
+      "cena_id": 3,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Prontinho! Agora vamos visitar as galinhas!",
+      "pose": "comida",
+      "cena": "comida",
+      "cena_id": 3,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Passinho pra cá,",
+      "pose": "caminhada",
+      "cena": "caminhada",
+      "cena_id": 4,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Passinho pra lá,",
+      "pose": "caminhada",
+      "cena": "caminhada",
+      "cena_id": 4,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Com meu baldinho eu vou caminhar!",
+      "pose": "caminhada",
+      "cena": "caminhada",
+      "cena_id": 4,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "O sol já nasceu,",
+      "pose": "caminhada",
+      "cena": "caminhada",
+      "cena_id": 4,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "O dia acordou,",
+      "pose": "caminhada",
+      "cena": "caminhada",
+      "cena_id": 4,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Lá no galinheiro o cocó chamou!",
+      "pose": "caminhada",
+      "cena": "caminhada",
+      "cena_id": 4,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Bom dia, Cocó!",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 5,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Cocó, cocó!",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 5,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Bom dia, Lili! Bom dia, Pipoca!",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 5,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "E bom dia para vocês também, pintinhos!",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 5,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Piu, piu, piu!",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 5,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Vocês sabem que som a galinha faz?",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 5,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "",
+      "legenda": "Vocês sabem que som a galinha faz?",
+      "pausa": 2,
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 5,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Cocoricó! Vamos fazer juntos?",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 5,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Cocó, cocó, cocoricó!",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 5,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Chegou a hora do café da manhã!",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Cocó, Lili e Pipoca, tem comidinha para todas!",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Sabiam que cuidar dos animais é uma tarefa muito importante?",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Eles precisam de alimento, água limpinha e muito carinho!",
+      "pose": "galinheiro",
+      "cena": "galinheiro",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Cocó, cocó, cocoricó,",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "A galinha canta e não está só!",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Bica aqui, bica acolá,",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Tem comidinha pra se alimentar!",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Piu, piu, piu, vem o pintinho,",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Anda juntinho pelo seu caminho!",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Com muito amor e muita atenção,",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Cuidamos dos bichos de coração!",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Cocó, cocó, cocoricó,",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Dança comigo, não fique só!",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Bate as asinhas, bate o pezinho,",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Vamos dançar com o Phipozinho!",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 6,
+      "cena_segundos": 45.0
+    },
+    {
+      "text": "Hum... nossas amigas já estão comendo, mas está faltando uma coisa muito importante!",
+      "pose": "agua",
+      "cena": "agua",
+      "cena_id": 7,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "O que será?",
+      "pose": "agua",
+      "cena": "agua",
+      "cena_id": 7,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "",
+      "legenda": "O que será?",
+      "pausa": 2,
+      "pose": "agua",
+      "cena": "agua",
+      "cena_id": 7,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Água!",
+      "pose": "agua",
+      "cena": "agua",
+      "cena_id": 7,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Assim como a gente, as galinhas precisam beber água limpinha todos os dias!",
+      "pose": "agua",
+      "cena": "agua",
+      "cena_id": 7,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Água fresquinha pra refrescar,",
+      "pose": "agua",
+      "cena": "agua",
+      "cena_id": 7,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Todo bichinho precisa tomar!",
+      "pose": "agua",
+      "cena": "agua",
+      "cena_id": 7,
+      "cena_segundos": 25.0
+    },
+    {
+      "text": "Olhem só o que encontramos aqui!",
+      "pose": "ovos",
+      "cena": "ovos",
+      "cena_id": 8,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "São ovos!",
+      "pose": "ovos",
+      "cena": "ovos",
+      "cena_id": 8,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "As galinhas botam ovos. Vamos contar quantos temos?",
+      "pose": "ovos",
+      "cena": "ovos",
+      "cena_id": 8,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Um!",
+      "pose": "ovos",
+      "cena": "ovos",
+      "cena_id": 8,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Dois!",
+      "pose": "ovos",
+      "cena": "ovos",
+      "cena_id": 8,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Três!",
+      "pose": "ovos",
+      "cena": "ovos",
+      "cena_id": 8,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Encontramos três ovos!",
+      "pose": "ovos",
+      "cena": "ovos",
+      "cena_id": 8,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Precisamos segurá-los com muito cuidado, porque a casquinha pode quebrar.",
+      "pose": "ovos",
+      "cena": "ovos",
+      "cena_id": 8,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Muito bem, amiguinhos! Terminamos nosso trabalho!",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 9,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Agora vamos dançar mais uma vez?",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 9,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Cocó, cocó, cocoricó,",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 9,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "A nossa fazenda é cheia de amor!",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 9,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Piu, piu, piu, canta o pintinho,",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 9,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Com água e comida fica alegrinho!",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 9,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Bate as palminhas, mexe o pezinho,",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 9,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Dá uma voltinha bem devagarinho!",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 9,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Com o Phipo é bom aprender,",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 9,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Tem tanta coisa pra gente fazer!",
+      "pose": "danca",
+      "cena": "danca",
+      "cena_id": 9,
+      "cena_segundos": 30.0
+    },
+    {
+      "text": "Hoje aprendemos três coisas muito importantes!",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 10,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Primeiro: precisamos alimentar os animais.",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 10,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Segundo: precisamos dar água fresquinha.",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 10,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Terceiro: precisamos cuidar deles com carinho!",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 10,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "E quantos ovos encontramos?",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 10,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "",
+      "legenda": "E quantos ovos encontramos?",
+      "pausa": 2,
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 10,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Três! Parabéns!",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 10,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Depois de cuidar dos animais, também precisamos lavar bem as mãos!",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 10,
+      "cena_segundos": 20.0
+    },
+    {
+      "text": "Obrigado por me ajudar hoje, amiguinhos!",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 11,
+      "cena_segundos": 15.0
+    },
+    {
+      "text": "Na próxima aventura, teremos mais uma missão aqui na fazenda!",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 11,
+      "cena_segundos": 15.0
+    },
+    {
+      "text": "Até logo!",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 11,
+      "cena_segundos": 15.0
+    },
+    {
+      "text": "Na fazenda do Phipo é assim,",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 11,
+      "cena_segundos": 15.0
+    },
+    {
+      "text": "Tem carinho do começo ao fim!",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 11,
+      "cena_segundos": 15.0
+    },
+    {
+      "text": "Vamos juntos aprender,",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 11,
+      "cena_segundos": 15.0
+    },
+    {
+      "text": "Logo a gente vai se ver!",
+      "pose": "fim",
+      "cena": "fim",
+      "cena_id": 11,
+      "cena_segundos": 15.0
+    }
+  ]
+}

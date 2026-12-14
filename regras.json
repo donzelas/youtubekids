@@ -1,0 +1,16 @@
+{
+  "personagem": "Phipo",
+  "idade": "2 a 5 anos",
+  "cenario": "fazenda",
+  "instrucoes": "Quando o roteiro vier completo, falar e desenhar exatamente o que está escrito, na mesma ordem, sem resumir e sem trocar as falas. Cada cena dura o tempo marcado. O vídeo fica entre 2 e 5 minutos. Phipo é o hipopótamo da fazenda, com jardineira jeans, camiseta amarela e chapéu de palha.",
+  "maxSilabas": 18,
+  "voz": "pt-BR-FranciscaNeural",
+  "rate": "-12%",
+  "pitch": "+8Hz",
+  "repeats": 1,
+  "privacyStatus": "public",
+  "madeForKids": true,
+  "texto": "",
+  "roteiroId": "001",
+  "lines": []
+}

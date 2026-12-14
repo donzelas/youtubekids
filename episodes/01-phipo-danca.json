@@ -1,0 +1,14 @@
+{
+  "id": "01-phipo-danca",
+  "title": "Phipo Dança | Fazenda do Phipo",
+  "description": "Phipo, a capivara, dança na fazenda.\nMúsica para crianças de 2 a 5 anos.\n\nPhipo pula. Phipo gira. Phipo sobe. Phipo dança.",
+  "language": "pt-BR",
+  "voice": "pt-BR-FranciscaNeural",
+  "repeats": 4,
+  "lines": [
+    {"text": "Phipo pula", "pose": "pula"},
+    {"text": "Phipo gira", "pose": "gira"},
+    {"text": "Phipo sobe", "pose": "sobe"},
+    {"text": "Phipo dança", "pose": "danca"}
+  ]
+}
