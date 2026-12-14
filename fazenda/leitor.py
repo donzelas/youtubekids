@@ -204,45 +204,9 @@ def _episodio_da_lista(numero: int, atividade: str, serie: str, abertura: list[s
     if serie.lower() not in titulo.lower():
         titulo = f"{serie} – {atividade.strip()}"
     pose = _pose_do_episodio(atividade)
-    linhas = _entradas(abertura, "abertura", 1, 15)
-    linhas.append(
-        {
-            "text": f"Hoje vamos: {atividade}.",
-            "pose": pose,
-            "cena": pose,
-            "cena_id": 2,
-            "cena_segundos": 240,
-        }
-    )
-    linhas.append(
-        {
-            "text": "Vocês querem ajudar o Phipo?",
-            "pose": pose,
-            "cena": pose,
-            "cena_id": 2,
-            "cena_segundos": 240,
-        }
-    )
-    linhas.append(
-        {
-            "text": "",
-            "legenda": "Vocês querem ajudar o Phipo?",
-            "pausa": 2,
-            "pose": pose,
-            "cena": pose,
-            "cena_id": 2,
-            "cena_segundos": 240,
-        }
-    )
-    linhas.extend(
-        _entradas(
-            [f"Phipo faz com carinho: {atividade}.", "Olhem só!", "Muito bem, amiguinhos!"],
-            pose,
-            2,
-            240,
-        )
-    )
-    linhas.extend(_entradas(encerramento, "fim", 3, 15))
+    from fazenda.historias import linhas_do_episodio
+
+    linhas = linhas_do_episodio(atividade, pose, abertura, encerramento)
     anterior = anteriores.get(titulo, {})
     item = {
         "id": f"{numero:03d}",
@@ -259,7 +223,7 @@ def _episodio_da_lista(numero: int, atividade: str, serie: str, abertura: list[s
         "duracaoSegundos": 270,
         "duracaoTexto": "4 min 30 s",
         "status": anterior.get("status", "na fila"),
-        "avisos": ["Este episódio usa a abertura, a atividade do título e o encerramento da temporada."],
+        "avisos": ["História própria deste episódio."],
     }
     if anterior.get("youtubeUrl"):
         item["youtubeUrl"] = anterior["youtubeUrl"]
@@ -516,6 +480,14 @@ def marcar_youtube(roteiro_id: str, url: str) -> None:
         if item["id"] == roteiro_id:
             item["youtubeUrl"] = url
             item["status"] = "no youtube"
+    salvar_fila(itens)
+
+
+def marcar_short(roteiro_id: str, url: str) -> None:
+    itens = ler_fila()
+    for item in itens:
+        if item["id"] == roteiro_id:
+            item["shortUrl"] = url
     salvar_fila(itens)
 
 

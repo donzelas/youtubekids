@@ -1,4 +1,4 @@
-"""Posta o próximo episódio. O Agendador do Windows chama isto uma vez por dia."""
+"""Às 9h posta 50 vídeos longos e depois 50 Shorts. O Windows chama isto sozinho."""
 
 from __future__ import annotations
 

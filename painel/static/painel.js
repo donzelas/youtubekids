@@ -232,7 +232,7 @@ async function fazerTudo() {
   const andamento = document.getElementById("andamento");
   if (botao.disabled) return;
   botao.disabled = true;
-  botao.textContent = "Fazendo o de hoje...";
+  botao.textContent = "Postando os de hoje...";
   document.getElementById("gerar").disabled = true;
   document.getElementById("enviar").disabled = true;
   try {
@@ -248,7 +248,7 @@ async function fazerTudo() {
     const estado = await (await fetch("/api/automatico/status")).json();
     const seguindo = estado.estado === "rodando";
     botao.disabled = seguindo;
-    botao.textContent = seguindo ? "Fazendo o de hoje..." : "Fazer o de hoje";
+    botao.textContent = seguindo ? "Postando os de hoje..." : "Postar os de hoje";
     document.getElementById("gerar").disabled = seguindo;
     if (seguindo) document.getElementById("enviar").disabled = true;
     else atualizarEnvio();
@@ -262,14 +262,14 @@ async function retomarAutomatico() {
   if (dados.estado !== "rodando") return;
   const botao = document.getElementById("tudo");
   botao.disabled = true;
-  botao.textContent = "Fazendo o de hoje...";
+  botao.textContent = "Postando os de hoje...";
   document.getElementById("andamento").textContent = dados.msg;
   await acompanhar("/api/automatico/status", (estado) => {
     document.getElementById("andamento").textContent = estado.msg;
   }, 20000);
   desenharFila(await (await fetch("/api/roteiros")).json());
   botao.disabled = false;
-  botao.textContent = "Fazer o de hoje";
+  botao.textContent = "Postar os de hoje";
   document.getElementById("gerar").disabled = false;
   atualizarEnvio();
 }

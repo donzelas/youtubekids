@@ -259,6 +259,22 @@ def catalogo_do_canal() -> list[dict]:
     return prontos
 
 
+def audiencia_do_canal() -> list[dict]:
+    """Junta o catálogo com o número de visualizações de cada vídeo."""
+    youtube = build("youtube", "v3", credentials=_credentials())
+    catalogo = catalogo_do_canal()
+    identificadores = [video["id"] for video in catalogo if video.get("id")]
+    vistas: dict[str, int] = {}
+    for inicio in range(0, len(identificadores), 50):
+        lote = identificadores[inicio : inicio + 50]
+        detalhe = youtube.videos().list(part="statistics", id=",".join(lote)).execute()
+        for video in detalhe.get("items") or []:
+            vistas[video["id"]] = int((video.get("statistics") or {}).get("viewCount") or 0)
+    for video in catalogo:
+        video["views"] = vistas.get(video["id"], 0)
+    return catalogo
+
+
 def achar_no_canal(titulo: str, catalogo: list[dict] | None = None) -> dict | None:
     alvo = _normalizar_titulo(titulo)
     if not alvo:
@@ -267,6 +283,50 @@ def achar_no_canal(titulo: str, catalogo: list[dict] | None = None) -> dict | No
         if _normalizar_titulo(video.get("title") or "") == alvo:
             return video
     return None
+
+
+def titulo_short(titulo: str) -> str:
+    sufixo = " #Shorts"
+    base = titulo.strip()
+    if base.lower().endswith("#shorts"):
+        return base[:100]
+    if len(base) + len(sufixo) <= 100:
+        return base + sufixo
+    return base[: 100 - len(sufixo)].rstrip() + sufixo
+
+
+def upload_short(video: Path, thumbnail: Path, episode: dict) -> str:
+    youtube = build("youtube", "v3", credentials=_credentials())
+    titulo = titulo_short(str(episode.get("titulo") or "A Fazenda do Phipo"))
+    body = {
+        "snippet": {
+            "title": titulo,
+            "description": (
+                f"{titulo}\n\n"
+                "Um pedacinho da Fazenda do Phipo para crianças de 2 a 5 anos.\n\n"
+                "#Shorts #FazendaDoPhipo #Phipo #DesenhoInfantil"
+            ),
+            "tags": _tags(""),
+            "categoryId": "1",
+            "defaultLanguage": episode.get("language") or "pt-BR",
+            "defaultAudioLanguage": episode.get("language") or "pt-BR",
+        },
+        "status": {
+            "privacyStatus": episode.get("privacyStatus", "public"),
+            "selfDeclaredMadeForKids": bool(episode.get("madeForKids", True)),
+        },
+    }
+    media = MediaFileUpload(str(video), mimetype="video/mp4", resumable=True, chunksize=8 * 1024 * 1024)
+    request = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
+    response = None
+    while response is None:
+        status, response = request.next_chunk()
+        if status:
+            print(f"short {int(status.progress() * 100)}%")
+    video_id = response["id"]
+    if thumbnail.is_file():
+        youtube.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(thumbnail)))
+    return f"https://youtu.be/{video_id}"
 
 
 def upload_video(video: Path, thumbnail: Path, episode: dict) -> str:

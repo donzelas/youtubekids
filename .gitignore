@@ -3,6 +3,7 @@ senha.txt
 client_secret*.json
 token.json
 output/
+roteiros/agenda.lock
 __pycache__/
 *.pyc
 .venv/
