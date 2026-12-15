@@ -1,4 +1,4 @@
-"""Às 9h posta 50 vídeos longos e depois 50 Shorts. O Windows chama isto sozinho."""
+"""Às 9h posta 50 vídeos e 50 Shorts. Um dia em português, o seguinte em inglês."""
 
 from __future__ import annotations
 

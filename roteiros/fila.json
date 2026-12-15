@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-14T14:24",
+  "atualizado": "2026-12-14T14:33",
   "itens": [
     {
       "id": "001",
@@ -13658,7 +13658,7 @@
       "seguir": true,
       "duracaoSegundos": 270,
       "duracaoTexto": "4 min 30 s",
-      "status": "na fila",
+      "status": "no youtube",
       "avisos": [
         "Leva nova, no tema mais visto: trator."
       ],
@@ -13667,7 +13667,8 @@
         "desenho": "Seguir cada cena na ordem do roteiro, com a mesma aparência do Phipo do começo ao fim.",
         "musica": "Melodia original baixinha. A letra entra falada, palavra por palavra, como está escrita.",
         "video": "Duração 4 min 30 s. Não resumir, não pular cena e não trocar as falas."
-      }
+      },
+      "youtubeUrl": "https://youtu.be/2MUJRjmPtb0"
     },
     {
       "id": "080",
@@ -13834,7 +13835,7 @@
       "seguir": true,
       "duracaoSegundos": 270,
       "duracaoTexto": "4 min 30 s",
-      "status": "na fila",
+      "status": "no youtube",
       "avisos": [
         "Leva nova, no tema mais visto: trator."
       ],
@@ -13843,7 +13844,8 @@
         "desenho": "Seguir cada cena na ordem do roteiro, com a mesma aparência do Phipo do começo ao fim.",
         "musica": "Melodia original baixinha. A letra entra falada, palavra por palavra, como está escrita.",
         "video": "Duração 4 min 30 s. Não resumir, não pular cena e não trocar as falas."
-      }
+      },
+      "youtubeUrl": "https://youtu.be/nkQ2OcrUY-w"
     },
     {
       "id": "081",
@@ -14010,7 +14012,7 @@
       "seguir": true,
       "duracaoSegundos": 270,
       "duracaoTexto": "4 min 30 s",
-      "status": "na fila",
+      "status": "no youtube",
       "avisos": [
         "Leva nova, no tema mais visto: horta."
       ],
@@ -14019,7 +14021,8 @@
         "desenho": "Seguir cada cena na ordem do roteiro, com a mesma aparência do Phipo do começo ao fim.",
         "musica": "Melodia original baixinha. A letra entra falada, palavra por palavra, como está escrita.",
         "video": "Duração 4 min 30 s. Não resumir, não pular cena e não trocar as falas."
-      }
+      },
+      "youtubeUrl": "https://youtu.be/rOmdOas3kEc"
     },
     {
       "id": "082",
@@ -14177,7 +14180,7 @@
       "seguir": true,
       "duracaoSegundos": 270,
       "duracaoTexto": "4 min 30 s",
-      "status": "na fila",
+      "status": "no youtube",
       "avisos": [
         "Leva nova, no tema mais visto: horta."
       ],
@@ -14186,7 +14189,8 @@
         "desenho": "Seguir cada cena na ordem do roteiro, com a mesma aparência do Phipo do começo ao fim.",
         "musica": "Melodia original baixinha. A letra entra falada, palavra por palavra, como está escrita.",
         "video": "Duração 4 min 30 s. Não resumir, não pular cena e não trocar as falas."
-      }
+      },
+      "youtubeUrl": "https://youtu.be/G2pAOrW2LJo"
     },
     {
       "id": "083",
@@ -14353,7 +14357,7 @@
       "seguir": true,
       "duracaoSegundos": 270,
       "duracaoTexto": "4 min 30 s",
-      "status": "na fila",
+      "status": "gerado",
       "avisos": [
         "Leva nova, no tema mais visto: horta."
       ],

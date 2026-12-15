@@ -137,10 +137,53 @@ def _limpar_tag(palavra: str) -> str:
     return " ".join(limpa.split())[:30]
 
 
-def _tags(texto: str) -> list[str]:
+_PALAVRAS_EN = [
+    "Phipos Farm",
+    "Phipo",
+    "kids cartoon",
+    "toddler",
+    "preschool",
+    "farm animals",
+    "nursery rhymes",
+    "kids songs",
+    "hippo",
+    "educational",
+    "baby songs",
+    "learn and play",
+    "farm",
+    "children",
+    "cartoon",
+    "made for kids",
+    "farm story",
+    "kids video",
+]
+_HASHTAGS_EN = [
+    "#PhiposFarm",
+    "#Phipo",
+    "#KidsCartoon",
+    "#Toddler",
+    "#Preschool",
+    "#FarmAnimals",
+    "#NurseryRhymes",
+    "#KidsSongs",
+    "#Educational",
+    "#BabySongs",
+    "#Hippo",
+    "#Children",
+    "#Farm",
+    "#Cartoon",
+    "#LearnAndPlay",
+]
+
+
+def _em_ingles(episode: dict) -> bool:
+    return str(episode.get("language") or "").lower().startswith("en")
+
+
+def _tags(texto: str, palavras: list[str] | None = None) -> list[str]:
     del texto
     escolhidas: list[str] = []
-    for palavra in _PALAVRAS:
+    for palavra in palavras or _PALAVRAS:
         tag = _limpar_tag(palavra)
         if len(tag) < 2 or any(tag.lower() == atual.lower() for atual in escolhidas):
             continue
@@ -167,7 +210,39 @@ def _capitulos(episode: dict) -> list[str]:
     return linhas
 
 
+def _publicacao_ingles(episode: dict) -> dict:
+    titulo = _titulo_youtube(episode)
+    falas = []
+    for linha in episode.get("lines") or []:
+        frase = str(linha.get("text") or "").strip()
+        if frase and frase not in falas:
+            falas.append(frase)
+    capitulos = _capitulos(episode)
+    partes = [
+        titulo,
+        "",
+        "A musical story from Phipo's Farm for kids ages 2 to 5.",
+        "Phipo is a cheerful hippo who cares for the farm animals, sings, and teaches gently.",
+        "",
+        "Watch it with your child. The story has a beginning, a job, and an ending, with no scares.",
+    ]
+    if falas[:12]:
+        partes.extend(["", "What your child hears:"])
+        partes.extend(f"- {frase}" for frase in falas[:12])
+    if capitulos:
+        partes.extend(["", "Chapters:"])
+        partes.extend(capitulos)
+    partes.extend(["", "Made for kids. An original cartoon from Phipo's Farm.", "", " ".join(_HASHTAGS_EN)])
+    return {
+        "title": titulo,
+        "description": "\n".join(partes).strip()[:4900],
+        "tags": _tags("", _PALAVRAS_EN),
+    }
+
+
 def montar_publicacao(episode: dict) -> dict:
+    if _em_ingles(episode):
+        return _publicacao_ingles(episode)
     texto = _texto_busca(episode)
     titulo = _titulo_youtube(episode)
     hashtags = _hashtags(texto)
@@ -298,15 +373,25 @@ def titulo_short(titulo: str) -> str:
 def upload_short(video: Path, thumbnail: Path, episode: dict) -> str:
     youtube = build("youtube", "v3", credentials=_credentials())
     titulo = titulo_short(str(episode.get("titulo") or "A Fazenda do Phipo"))
+    if _em_ingles(episode):
+        descricao = (
+            f"{titulo}\n\n"
+            "A little story from Phipo's Farm for kids ages 2 to 5.\n\n"
+            "#Shorts #PhiposFarm #Phipo #KidsCartoon"
+        )
+        tags = _tags("", _PALAVRAS_EN)
+    else:
+        descricao = (
+            f"{titulo}\n\n"
+            "Um pedacinho da Fazenda do Phipo para crianças de 2 a 5 anos.\n\n"
+            "#Shorts #FazendaDoPhipo #Phipo #DesenhoInfantil"
+        )
+        tags = _tags("")
     body = {
         "snippet": {
             "title": titulo,
-            "description": (
-                f"{titulo}\n\n"
-                "Um pedacinho da Fazenda do Phipo para crianças de 2 a 5 anos.\n\n"
-                "#Shorts #FazendaDoPhipo #Phipo #DesenhoInfantil"
-            ),
-            "tags": _tags(""),
+            "description": descricao,
+            "tags": tags,
             "categoryId": "1",
             "defaultLanguage": episode.get("language") or "pt-BR",
             "defaultAudioLanguage": episode.get("language") or "pt-BR",

@@ -491,6 +491,22 @@ def marcar_short(roteiro_id: str, url: str) -> None:
     salvar_fila(itens)
 
 
+def marcar_en(roteiro_id: str, url: str) -> None:
+    itens = ler_fila()
+    for item in itens:
+        if item["id"] == roteiro_id:
+            item["enUrl"] = url
+    salvar_fila(itens)
+
+
+def marcar_en_short(roteiro_id: str, url: str) -> None:
+    itens = ler_fila()
+    for item in itens:
+        if item["id"] == roteiro_id:
+            item["enShortUrl"] = url
+    salvar_fila(itens)
+
+
 def buscar(roteiro_id: str) -> dict | None:
     for item in ler_fila():
         if item["id"] == roteiro_id:
