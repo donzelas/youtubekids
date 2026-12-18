@@ -1,0 +1,18 @@
+{
+  "name": "inscritos-phipo",
+  "private": true,
+  "type": "module",
+  "description": "agent project: inscritos-phipo",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.8.2",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}
